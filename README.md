@@ -198,7 +198,9 @@ Validasi Lowongan: teks `judul`/`departemen`/`lokasi` wajib diisi & maks 100 kar
 
 ## 📸 Dokumentasi
 
-Screenrecord demonstrasi program tersimpan di folder `dokumentasi/`:
 
-- `dokumentasi/demo_kandidat.mp4` ← (isi manual)
-- `dokumentasi/demo_lowongan.mp4` ← (isi manual)
+https://github.com/user-attachments/assets/bd571414-784e-4bde-9144-4e297368f71a
+
+
+
+
